@@ -11,6 +11,7 @@ Funk Planet is a Minecraft server where you can play Minecraft!
 Send your Minecraft account name (appears as "Profile Name" on minecraft.net) to murphy_slaw on PoliticsFilter.
 
 Once you are confirmed to be on the accept list, choose "Multiplayer" from the Minecraft title screen and click the "add server" button.
+
 Server Name: Funk Planet
 Server Address: funkplanet.minecraft.best
 
