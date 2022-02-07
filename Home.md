@@ -30,6 +30,8 @@ Leave the port as the default (19132).
 
 Let murphy_slaw on PoliticsFilter know that you are about to join for the first time. Click "Join Server". Some stuff will happen and then you will get kicked because you aren't in the accept list for the server. murphy_slaw will add you to the accept list and then you should be able to connect normally.
 
+If you are on a console version of Minecraft that doesn't support adding custom servers, check out [BedrockConnect](https://github.com/Pugmatt/BedrockConnect). I have used it and it works. I can't offer support for setting it up, though.
+
 ## Rules and Stuff
 
 * Be excellent to each other. No griefing, theft, duping. No spam/harassment/hate speech/bullying.
