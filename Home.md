@@ -12,8 +12,8 @@ Send your Minecraft account name (appears as "Profile Name" on minecraft.net) to
 
 Once you are confirmed to be on the accept list, choose "Multiplayer" from the Minecraft title screen and click the "add server" button.
 
-Server Name: Funk Planet
-Server Address: funkplanet.minecraft.best
+* Server Name: Funk Planet
+* Server Address: funkplanet.minecraft.best
 
 Once the server appears in the server list, select it and click "Join Server" and you will be transported to Funk Planet.
 
@@ -23,8 +23,8 @@ The server is running a proxy called Geyser that allows Bedrock Edition clients 
 
 In your Minecraft client, click the Servers tab. Scroll to the bottom and choose "Add Server".
 
-Server Name: Funk Planet
-Server Address: funkplanet.minecraft.best
+* Server Name: Funk Planet
+* Server Address: funkplanet.minecraft.best
 
 Leave the port as the default (19132).
 
