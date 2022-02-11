@@ -49,8 +49,17 @@ If you are on a console version of Minecraft that doesn't support adding custom 
 
 A dynamic map can be found at http://funkplanet.minecraft.best:8123. Once you have established a base, ask a mod to add an icon to the map for you, if you like.
 
-There is currently a world border 2500 blocks from spawn in every direction. It's shown on the map as a red outline. This may be expanded in the future.
+There is currently a world border 3750 blocks from spawn in every direction. It's shown on the map as a red outline. This may be expanded in the future.
 
 You're encouraged to build on the main island chain in the center of the map. You can build elsewhere but it would be more fun if players bump into each other occasionally.
 
 The End is temporarily closed. Once folks have gotten established access to The End will be enabled and maybe we can all party down and kill the Ender Dragon together.
+
+### New: Add pins to the map with banners!
+
+I've added a plugin to the Dynmap that allows folks to easily add markers to the map using banners.
+
+To add a marker to the map:
+1. Craft a banner (six wool of any color, one stick).
+2. Rename the banner by putting it on an anvil and changing its name. This will cost 1 experience level. Whatever you name the banner is the label that will  appear on the map.
+3.  Place the banner somewhere in the world. A banner marker will appear on the map at the banner's coordinates.
